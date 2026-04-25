@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "Karim Benzema",
+        "edad": 34,
+        "ficha": "20.000.000€",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Shahter-Reak_M_2015_%2815%29.jpg"
+    },
+    {
+        "nombre": "Vinicius Jr",
+        "edad": 23,
+        "ficha": "80.000.000€",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/3/37/Vinicius_Jr_2018_%28cropped%29.jpg"
+    },
+    {
+        "nombre": "Luka Modric",
+        "edad": 36,
+        "ficha": "15.000.000€",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Luka_Modri%C4%87_2010.jpg/250px-Luka_Modri%C4%87_2010.jpg"
+    },
+    {
+        "nombre": "Sergio Ramos",
+        "edad": 35,
+        "ficha": "10.000.000€",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/SergioRamos_in_2010-11.jpg/330px-SergioRamos_in_2010-11.jpg"
+    }
+]

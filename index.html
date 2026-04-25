@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jugadores Real Madrid</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0e0e0;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            width: 80%;
+            margin: 0 auto;
+            /* Para centrar la caja */
+            padding: 20px;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #333;
+            text-align: center;
+        }
+
+        #contenedor {
+            text-align: center;
+        }
+
+        #contenedor div {
+            display: inline-block;
+            border: 1px solid gray;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            padding: 10px;
+            width: 200px;
+            margin: 10px;
+            vertical-align: top;
+        }
+
+        #contenedor img {
+            width: 150px;
+            height: 150px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Nuevos elementos en HTML: Div</h1>
+        <h2>Jugadores del Real Madrid</h2>
+
+        <div id="contenedor"></div>
+
+        <script>
+            const contenedor = document.getElementById("contenedor");
+
+            fetch('assets/jugadores-madrid.json')
+                .then(response => response.json())
+                .then(jugadores => {
+                    jugadores.forEach(jugador => {
+                        let divJugador = document.createElement("div");
+                        let tituloJugador = document.createElement("h3");
+                        let tituloEdad = document.createElement("h3");
+                        let tituloFicha = document.createElement("h3");
+                        let imagenJugador = document.createElement("img");
+
+                        tituloJugador.textContent = jugador.nombre;
+                        tituloJugador.style.fontWeight = "bold";
+                        tituloJugador.style.color = "#000";
+
+                        tituloEdad.textContent = "Edad: " + jugador.edad;
+                        tituloFicha.textContent = "Ficha: " + jugador.ficha;
+
+                        imagenJugador.src = jugador.foto;
+                        imagenJugador.alt = "Foto de " + jugador.nombre;
+
+                        divJugador.appendChild(imagenJugador);
+                        divJugador.appendChild(tituloJugador);
+                        divJugador.appendChild(tituloEdad);
+                        divJugador.appendChild(tituloFicha);
+
+                        contenedor.appendChild(divJugador);
+                    });
+                })
+                .catch(error => console.error("Error al cargar los jugadores:", error));
+        </script>
+    </div>
+</body>
+
+</html>
